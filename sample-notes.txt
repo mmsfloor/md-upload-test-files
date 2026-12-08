@@ -1,0 +1,3 @@
+Plain text file for URL upload test.
+It contains only sample text.
+Marker: TXT-END
